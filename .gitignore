@@ -1,0 +1,14 @@
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Database and sensitive files
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/jwt.secret
+
+# Logs
+*.log

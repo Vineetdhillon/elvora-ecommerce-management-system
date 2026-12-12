@@ -1,0 +1,23 @@
+
+[
+  {
+    "question": "What is Elvora?",
+    "answer": "Elvora is an online shopping platform offering quality products at affordable prices."
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "You can track your order from the My Orders section of your account."
+  },
+  {
+    "question": "What is your return policy?",
+    "answer": "You can request a return according to the return policy applicable to your order."
+  },
+  {
+    "question": "How can I contact customer support?",
+    "answer": "You can contact our support team through the Contact Us section."
+  },
+  {
+    "question": "What payment methods are accepted?",
+    "answer": "Available payment methods are displayed during checkout."
+  }
+]

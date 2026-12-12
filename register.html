@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Ecommerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="store.css">
+</head>
+<body>
+    <section id="header">
+        <a href="index.html"><img src="img/logo2.png" class="logo" alt=""></a>
+
+        <div>
+            <ul id="navbar">
+                 <li><a href="index.html">Home</a></li>   
+                 <li><a href="shop.html">Shop</a></li> 
+                 <li><a href="blog.html">Blog</a></li> 
+                 <li><a href="about.html">About</a></li> 
+                 <li><a href="contact.html">contact</a></li> 
+                 <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li> 
+            </ul>
+        </div>
+
+    </section>
+
+    <section id="page-header" class="about-header">
+        <h2>#Join Us</h2>
+        <p>Create your account</p>
+    </section>
+
+    <section id="auth" class="section-p1">
+        <div class="auth-card">
+            <h2>Create account</h2>
+            <p>Sign up to place orders and track them in one place.</p>
+            <div class="form-error" id="form-error" role="alert"></div>
+            <form id="register-form" novalidate>
+                <div class="field"><label for="reg-name">Full name</label><input type="text" id="reg-name" maxlength="80" autocomplete="name" required></div>
+                <div class="field"><label for="reg-email">Email</label><input type="email" id="reg-email" maxlength="120" autocomplete="email" required></div>
+                <div class="field"><label for="reg-phone">Phone (optional)</label><input type="tel" id="reg-phone" maxlength="15" autocomplete="tel"></div>
+                <div class="field"><label for="reg-password">Password (min 8 characters)</label><input type="password" id="reg-password" maxlength="72" autocomplete="new-password" required></div>
+                <div class="field"><label for="reg-confirm">Confirm password</label><input type="password" id="reg-confirm" maxlength="72" autocomplete="new-password" required></div>
+                <button type="submit" class="normal btn-green">Create account</button>
+            </form>
+            <p class="auth-switch">Already have an account? <a href="login.html">Login</a></p>
+        </div>
+    </section>
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign up For News Letter</h4>
+            <p>Get E-mail updates about our latest trendy styles and <span>special offers</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your Email address">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+    
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo2.png" alt="">
+            <h4> contact</h4>
+            <p><strong>Address: </strong>Gurugram Haryana</p>
+            <p><strong>Phone:</strong>+912345678943</p>
+            <p><strong>Working Hours:</strong>10:00-18:00,Mon-Sat</p>
+            <div  class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+                
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Condition</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">view cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play Store</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateway</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+        <div class="copyright">
+            <p>© 2026,Vineet Dhillon - Ecommerce Template</p>
+        </div>
+        
+    </footer>
+
+    <script src="store.js"></script>
+</body>
+</html>
